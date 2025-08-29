@@ -1,0 +1,162 @@
+/* Navigation page specific styles */
+.leaflet-container {
+  height: 100vh !important;
+  width: 100vw !important;
+  background: #374151 !important;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  z-index: 1 !important;
+}
+
+.leaflet-control-container {
+  z-index: 2;
+}
+
+.leaflet-control-zoom {
+  background: rgba(255, 255, 255, 0.95) !important;
+  border: none !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15) !important;
+  overflow: hidden;
+}
+
+.leaflet-control-zoom-in,
+.leaflet-control-zoom-out {
+  color: #374151 !important;
+  background: rgba(255, 255, 255, 0.95) !important;
+  border: none !important;
+  font-size: 18px !important;
+  font-weight: bold !important;
+  width: 44px !important;
+  height: 44px !important;
+  line-height: 44px !important;
+}
+
+.leaflet-control-zoom-in:hover,
+.leaflet-control-zoom-out:hover {
+  background: rgba(255, 255, 255, 1) !important;
+  color: #1f2937 !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(0, 0, 0, 0.7) !important;
+  color: rgba(255, 255, 255, 0.8) !important;
+  border-radius: 8px !important;
+  padding: 4px 8px !important;
+  margin: 8px !important;
+}
+
+.leaflet-control-attribution a {
+  color: rgba(96, 165, 250, 1) !important;
+}
+
+/* Layer Control Styling */
+.leaflet-control-layers {
+  background: rgba(255, 255, 255, 0.95) !important;
+  border: none !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15) !important;
+  padding: 8px !important;
+  margin: 8px !important;
+  backdrop-filter: blur(8px) !important;
+}
+
+.leaflet-control-layers-toggle {
+  background: rgba(255, 255, 255, 0.95) !important;
+  border-radius: 12px !important;
+  width: 44px !important;
+  height: 44px !important;
+  background-image: none !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.leaflet-control-layers-toggle::after {
+  content: "🗺️" !important;
+  font-size: 18px !important;
+  line-height: 1 !important;
+}
+
+.leaflet-control-layers-list {
+  margin: 8px 0 !important;
+  min-width: 180px !important;
+}
+
+.leaflet-control-layers label {
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  color: #374151 !important;
+  padding: 6px 8px !important;
+  border-radius: 8px !important;
+  transition: all 0.2s ease !important;
+  cursor: pointer !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.leaflet-control-layers label:hover {
+  background: rgba(59, 130, 246, 0.1) !important;
+  color: #1f2937 !important;
+}
+
+.leaflet-control-layers-base input[type="radio"] {
+  margin-right: 8px !important;
+  accent-color: #2563eb !important;
+}
+
+/* Custom marker styles */
+.user-location-marker {
+  z-index: 1000;
+}
+
+.user-location-marker .border-l-3 {
+  border-left-width: 6px;
+}
+
+.user-location-marker .border-r-3 {
+  border-right-width: 6px;
+}
+
+.user-location-marker .border-b-6 {
+  border-bottom-width: 12px;
+}
+
+.destination-marker {
+  z-index: 999;
+}
+
+/* Floating Action Buttons */
+.fab-shadow {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.fab-shadow:hover {
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.2);
+}
+
+/* Route line styling */
+.leaflet-interactive {
+  stroke-width: 6px !important;
+  stroke: #2563eb !important;
+  stroke-opacity: 0.8 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+}
+
+/* Popup styling */
+.leaflet-popup-content-wrapper {
+  background: rgba(255, 255, 255, 0.95) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2) !important;
+}
+
+.leaflet-popup-content {
+  color: #1f2937 !important;
+  font-weight: 500 !important;
+}
+
+.leaflet-popup-tip {
+  background: rgba(255, 255, 255, 0.95) !important;
+}
